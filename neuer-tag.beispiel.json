@@ -1,0 +1,12 @@
+{
+  "date": "2026-07-15",
+  "items": [
+    {
+      "topic": "Praxis & Tools",
+      "title": "Beispiel-News zum Ausprobieren",
+      "summary": "So sieht ein Eintrag aus. Kopiere diese Datei, passe Datum und Items an und rufe add-day.mjs damit auf.",
+      "source": "The Neuron",
+      "url": "https://www.theneurondaily.com/"
+    }
+  ]
+}

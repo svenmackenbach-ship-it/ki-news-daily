@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KI-News Daily</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📰</text></svg>">
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="title-block">
+        <h1>KI-News Daily</h1>
+        <p id="current-date" class="current-date">–</p>
+      </div>
+      <label class="date-picker">
+        <span class="date-picker__label">Ausgabe</span>
+        <select id="date-select" aria-label="Ausgabe wählen"></select>
+      </label>
+    </div>
+  </header>
+
+  <main id="content" class="content">
+    <p class="loading">Lade News …</p>
+  </main>
+
+  <footer class="site-footer">
+    <p>KI-News Daily · täglich frisch · statisch gehostet auf GitHub Pages</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

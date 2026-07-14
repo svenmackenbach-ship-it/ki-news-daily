@@ -1,0 +1,75 @@
+[
+  {
+    "date": "2026-07-14",
+    "items": [
+      {
+        "topic": "Praxis & Tools",
+        "title": "Claude Code bekommt geplante Cloud-Agenten",
+        "summary": "Neue Routinen lassen Coding-Agenten per Cron in der Cloud laufen und Ergebnisse automatisch als PR zurückspielen. Spart wiederkehrende Wartungsaufgaben.",
+        "source": "The Neuron",
+        "url": "https://www.theneurondaily.com/"
+      },
+      {
+        "topic": "Praxis & Tools",
+        "title": "Neues VS-Code-Plugin für lokale Modelle",
+        "summary": "Ein Open-Source-Plugin bindet lokale LLMs direkt in den Editor ein, inklusive Kontext aus dem Repo. Interessant für datensensible Teams.",
+        "source": "GitHub Blog",
+        "url": "https://github.blog/"
+      },
+      {
+        "topic": "Forschung & Modelle",
+        "title": "Kleineres Modell schlägt Vorgänger bei Reasoning",
+        "summary": "Ein 8B-Modell erreicht dank besserem Training die Reasoning-Leistung früherer 30B-Modelle. Zeigt den Trend zu Effizienz statt reiner Größe.",
+        "source": "arXiv",
+        "url": "https://arxiv.org/"
+      },
+      {
+        "topic": "Business & DACH",
+        "title": "Münchner Startup sammelt 40 Mio. € für KI-Agenten ein",
+        "summary": "Das Unternehmen automatisiert Backoffice-Prozesse im Mittelstand und will damit den DACH-Markt erobern. Series A geführt von europäischen VCs.",
+        "source": "Handelsblatt",
+        "url": "https://www.handelsblatt.com/"
+      },
+      {
+        "topic": "Regulierung & Gesellschaft",
+        "title": "EU AI Act: Erste Umsetzungsleitlinien veröffentlicht",
+        "summary": "Die Kommission konkretisiert Pflichten für Anbieter von General-Purpose-Modellen. Unternehmen erhalten mehr Klarheit zu Dokumentation und Transparenz.",
+        "source": "Netzpolitik.org",
+        "url": "https://netzpolitik.org/"
+      }
+    ]
+  },
+  {
+    "date": "2026-07-13",
+    "items": [
+      {
+        "topic": "Praxis & Tools",
+        "title": "Prompt-Bibliothek für Meeting-Zusammenfassungen",
+        "summary": "Eine kuratierte Sammlung getesteter Prompts erzeugt strukturierte Protokolle aus Transkripten. Direkt einsetzbar ohne eigenes Tuning.",
+        "source": "Ben's Bites",
+        "url": "https://bensbites.com/"
+      },
+      {
+        "topic": "Forschung & Modelle",
+        "title": "Studie: Lange Kontextfenster verlieren an Präzision",
+        "summary": "Forscher zeigen, dass Modelle Informationen in der Mitte sehr langer Kontexte häufiger übersehen. Retrieval bleibt wichtig trotz großer Fenster.",
+        "source": "arXiv",
+        "url": "https://arxiv.org/"
+      },
+      {
+        "topic": "Business & DACH",
+        "title": "SAP integriert generative KI in Kernprodukte",
+        "summary": "Der Walldorfer Konzern rollt KI-Assistenten über die gesamte Produktpalette aus. Fokus liegt auf Prozessautomatisierung für Bestandskunden.",
+        "source": "heise online",
+        "url": "https://www.heise.de/"
+      },
+      {
+        "topic": "Regulierung & Gesellschaft",
+        "title": "Diskussion um KI-Kennzeichnungspflicht in Deutschland",
+        "summary": "Politik und Verbände debattieren über verpflichtende Wasserzeichen für KI-generierte Inhalte. Ziel ist mehr Transparenz gegen Desinformation.",
+        "source": "Tagesschau",
+        "url": "https://www.tagesschau.de/"
+      }
+    ]
+  }
+]
